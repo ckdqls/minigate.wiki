@@ -1,1 +1,1 @@
-Welcome to the minigate wiki!
+Jjeswseo가 만듬
